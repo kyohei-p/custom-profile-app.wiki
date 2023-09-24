@@ -40,7 +40,6 @@ works {
   datetime created_at
   datetime updated_at
   integer user_id FK
-　　　　string language_id FK
 }
 
 languages {
